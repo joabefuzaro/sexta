@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Formulario HTML</h1>
+    <form method="post" action="grava.php">
+        <label for="nome"> Nome: </label><input type="text" name="nome" id="nome" placeholder="NomeCompleto"><br>
+        <label for="senha"> Senha:</label> <input type="password" name="senha" id="senha"><br>
+        sexo:
+        <input type="radio" name="sexo" value="M" id="masculino" checked><label for="masculino">Masculino</label>
+        <input type="radio" name="sexo" value="F" id="feminino"><label for="feminino"> Feminino </label>
+        <Br> Esportes que pratica:<br>
+            <input type="checkbox" name="esporte1" id="futebol" value="futebol"><label for="futebol">Futebol</label><br>
+            <input type="checkbox" name="esporte2" id="basquete" value="basquete"><label for="basquete">Basuete</label><br>
+            <select name="cidades">
+                <option value="1">Uberaba</option>
+                <option value="2">Uberlândia</option>
+                <option value="3">Araxá</option>
+                <option value="4">Igrapava</option>
+
+            </select>
+
+
+       <br> <input type="submit" value="ENVIAR">
+    </form>
+</body>
+</html>
